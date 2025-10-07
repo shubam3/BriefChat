@@ -1,0 +1,14 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+transformers==4.44.2
+torch>=2.2.0
+sentencepiece==0.2.0
+evaluate==0.4.2
+rouge-score==0.1.2
+spacy==3.8.2
+# Optional; only if you want coreference resolution
+spacy-coref==1.1.0
+numpy>=1.26,<3.0
+pandas==2.2.2
+jinja2==3.1.4

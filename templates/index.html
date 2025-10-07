@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dialogue Summarizer</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 2rem; }
+      textarea { width: 100%; height: 260px; }
+      .row { margin: 1rem 0; }
+      .summary { white-space: pre-wrap; padding: 1rem; border: 1px solid #ddd; border-radius: 8px; background: #fafafa; }
+      button { padding: 0.6rem 1rem; font-size: 1rem; }
+      label { display: inline-flex; align-items: center; gap: 0.5rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Dialogue Summarizer</h1>
+    <div class="row">
+      <label>
+        <input type="checkbox" id="addTags" checked /> Add DSM-style tags
+      </label>
+    </div>
+    <div class="row">
+      <textarea id="dialogue" placeholder="#Person1#: Hello\n#Person2#: Hi there..."></textarea>
+    </div>
+    <div class="row">
+      <button id="run">Summarize</button>
+      <span id="status" style="margin-left: 1rem;"></span>
+    </div>
+    <div class="row">
+      <h3>Summary</h3>
+      <div id="summary" class="summary"></div>
+    </div>
+    <script>
+      const apiBase = location.origin;
+      const runBtn = document.getElementById('run');
+      const statusEl = document.getElementById('status');
+      const outEl = document.getElementById('summary');
+
+      runBtn.addEventListener('click', async () => {
+        const dialogue = document.getElementById('dialogue').value.trim();
+        const addTags = document.getElementById('addTags').checked;
+        if (!dialogue) { outEl.textContent = 'Please enter a dialogue.'; return; }
+        statusEl.textContent = 'Running...';
+        outEl.textContent = '';
+        try {
+          const res = await fetch(`${apiBase}/summarize`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ dialogue, add_tags: addTags })
+          });
+          if (!res.ok) throw new Error(`${res.status}`);
+          const data = await res.json();
+          outEl.textContent = data.summary || '(empty)';
+          statusEl.textContent = 'Done';
+        } catch (e) {
+          statusEl.textContent = 'Error';
+          outEl.textContent = 'Request failed: ' + e;
+        }
+      });
+    </script>
+  </body>
+</html>

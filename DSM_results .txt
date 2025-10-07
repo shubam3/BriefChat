@@ -1,0 +1,350 @@
+Summary 1
+Human Summary:
+Ms. Dawson takes a dictation for #Person1# about prohibiting the use of Instant Message programs in the office. They argue about its reasonability but #Person1# still insists.
+Generated Summary:
+#Person1 wants Ms. Dawson to take dictation for him.
+ROUGE-L: 0.2222
+
+Summary 2
+Human Summary:
+#Person2# complains to #Person1# about the traffic jam, #Person1# suggests quitting driving and taking public transportation instead.
+Generated Summary:
+#Person2 got stuck in traffic again. #Person1 suggests taking public transport to work. #Person2 is going to quit driving to work.
+ROUGE-L: 0.3158
+
+Summary 3
+Human Summary:
+#Person1# tells Kate that Masha and Hero are getting a peaceful divorce. Kate feels surprised and asks about their kids.
+Generated Summary:
+Masha and Hero are getting divorced.
+ROUGE-L: 0.3846
+
+Summary 4
+Human Summary:
+#Person1# and Brian are at the birthday party of Brian. Brian thinks #Person1# looks great and is popular.
+Generated Summary:
+#Person1 is at a birthday party. #Person2 invites him to dance.
+ROUGE-L: 0.2759
+
+Summary 5
+Human Summary:
+#Person2# shows #Person1# around the constructing Olympic stadium and introduces the stadium.
+Generated Summary:
+#Person1# and #Person2# are visiting the Olympic park.
+ROUGE-L: 0.3
+
+Summary 6
+Human Summary:
+#Person1# wants to start #Person1#'s own business, but #Person2# warns #Person1# of the hassle. #Person2# tells #Person1# what is needed in a business plan and #Person1# decides to stick to the old job for now.
+Generated Summary:
+#Person1 is tired of his job. He wants to start a new business. #Person2 explains the process of writing a business plan.
+ROUGE-L: 0.3448
+
+Summary 7
+Human Summary:
+#Person1# thinks #Person2# has chicken pox and warns #Person2# about the possible hazards but #Person2# thinks it will be fine.
+Generated Summary:
+#Person2 is scratching herself. #Person1 thinks she has chicken pox.
+ROUGE-L: 0.3333
+
+Summary 8
+Human Summary:
+#Person2# is checking out and asks #Person1# for the bill. #Person1# gives #Person2# a wrong bill at first then corrects it.
+Generated Summary:
+#Person2 is in Room 309. She's checking out today. She wants to see her hotel bill.
+ROUGE-L: 0.2632
+
+Summary 9
+Human Summary:
+#Person1# is begging Steven to persuade his wife not to divorce him. Steven agrees.
+Generated Summary:
+#Person1's wife is going to divorce him because he has an affair with his secretary. #Person2 will try to persuade her to reconsider the divorce.
+ROUGE-L: 0.3
+
+Summary 10
+Human Summary:
+#Person1# and #Person2# are talking about Abraham Lincoln. They think he was a noble man.
+Generated Summary:
+#Person1: Abraham Lincoln is a man of sound character.
+ROUGE-L: 0.4167
+
+Summary 11
+Human Summary:
+#Person2# plans to have a trip in Hebei but #Person1# says there are sandstorms in there.
+Generated Summary:
+#Person2 is going to Hebei for a trip.
+ROUGE-L: 0.3333
+
+Summary 12
+Human Summary:
+#Person2# comes to the birthday party of Francis and sends him a remote car model.
+Generated Summary:
+#Person2 invited #Person1 to his birthday party. He gave him a remote car model and his favorite brand.
+ROUGE-L: 0.5455
+
+Summary 13
+Human Summary:
+Tony got caught cheating and feels ashamed. Steven tells him to learn from it and study hard.
+Generated Summary:
+#Person2# got caught cheating in school.
+ROUGE-L: 0.2609
+
+Summary 14
+Human Summary:
+#Person1# is catching a train. Tom asks #Person1# not to hurry.
+Generated Summary:
+#Person1: It's ten to nine. #Person2: What time is it now? #Person1: It's nine thirty.
+ROUGE-L: 0.2143
+
+Summary 15
+Human Summary:
+#Person1# has a bad lifestyle. #Person2# kindly advises #Person1# to be positive.
+Generated Summary:
+#Person1 is worried about his future. #Person2 gives him some advice.
+ROUGE-L: 0.1739
+
+Summary 16
+Human Summary:
+#Person2# is surprised to know from #Person1# that Ruojia is married. Then #Person2# finds Ruojia has sent an email about it. They will go to Ruojia's party and give their presents to her.
+Generated Summary:
+#Person1 will go to Ruojia's party tonight.
+ROUGE-L: 0.3333
+
+Summary 17
+Human Summary:
+#Person1# is about to make a prank. #Person2# thinks it's cruel at first but then joins.
+Generated Summary:
+#Person1 wants to make some friends. #Person2 thinks it's cruel.
+ROUGE-L: 0.5714
+
+Summary 18
+Human Summary:
+Mike describes to #Person1# his sister's characters and personality.
+Generated Summary:
+Mike's sister is tall and pretty, but she's not as clever as Mike.
+ROUGE-L: 0.24
+
+Summary 19
+Human Summary:
+#Person2# checks #Person1#'s physical condition and finds #Person1# has a fever.
+Generated Summary:
+#Person1 has a headache. #Person2 thinks he has a fever.
+ROUGE-L: 0.3636
+
+Summary 20
+Human Summary:
+#Person2# wants to buy a new mobile phone from #Person1#.
+Generated Summary:
+#Person2 wants to buy a new mobile phone.
+ROUGE-L: 0.8889
+
+Summary 21
+Human Summary:
+Frank explains to Judy the reason why he took a job at the Post office is that the government offers excellent health insurance benefits for its employees.
+Generated Summary:
+#Person2 has a new job at the Post Office. She is supposed to work at 5am everyday, and only get 45 minutes for lunch. The government offers excellent health insurance benefits.
+ROUGE-L: 0.4828
+
+Summary 22
+Human Summary:
+#Person2# is describing the educational background and previous working experience to #Person1# in a job interview.
+Generated Summary:
+#Person2# is applying for a job as a secretary.
+ROUGE-L: 0.32
+
+Summary 23
+Human Summary:
+#Person1# is not satisfied with the steak and #Person2# will change it.
+Generated Summary:
+#Person1 ordered a medium rare steak. It's not to his satisfaction. #Person2 will bring him another.
+ROUGE-L: 0.2759
+
+Summary 24
+Human Summary:
+#Person1# tells Tom that his novel has won the Nobel Prize.
+Generated Summary:
+Tom's novel has won the Nobel Prize.
+ROUGE-L: 0.7368
+
+Summary 25
+Human Summary:
+#Person1# asks #Person2# about #Person2#'s qualification for the job.
+Generated Summary:
+#Person2# is applying for a job as a student engineer.
+ROUGE-L: 0.3
+
+Summary 26
+Human Summary:
+#Person1# and #Person2# talk about their drinking capacity and their drinking habits. They decide to have a drink together tomorrow night.
+Generated Summary:
+#Person1 is a beer drinker. #Person2 is not a big drinker. They usually go to places that have specials. #Person1 and #Person2 are going out tomorrow night.
+ROUGE-L: 0.2917
+
+Summary 27
+Human Summary:
+May's mother asks May for help in preparing for a picnic. May gives her a hand.
+Generated Summary:
+#Person1's mother invites her daughter to a picnic. #Person2 refuses.
+ROUGE-L: 0.2857
+
+Summary 28
+Human Summary:
+James and Muriel are talking while waiting for Susan, Muriel's associate. They talk about how they spent the holiday with their families.
+Generated Summary:
+#Person1 is meeting with James about the new account. #Person2 is meeting with Susan Kim about the new account.
+ROUGE-L: 0.1905
+
+Summary 29
+Human Summary:
+#Person1# wants to withdraw money from an ATM, but the ATM automatically transfers 10000 USD to the World Wildlife Foundation after confirming the withdrawal option. #Person1# gets mad and somehow locked in.
+Generated Summary:
+#Person1 is a customer at Universal Bank. He wants to withdraw 10000 USD to the World Wildlife Foundation. #Person2 tells him to press 1. #Person1 refuses to withdraw the money. #Person2 tells #Person1 the exits have been sealed.
+ROUGE-L: 0.3714
+
+Summary 30
+Human Summary:
+#Person2# shares #Person2#'s communication strategy with #Person1#.
+Generated Summary:
+#Person2 is an outgoing person who likes to be with a lot of friends.
+ROUGE-L: 0.1818
+
+Summary 31
+Human Summary:
+Mr. Polly is tired and wants a break from work. #Person1# cannot buy a bottle of soft drink for him.
+Generated Summary:
+#Person2 wants to take a break from his job. #Person1 will buy a bottle of soft drink for him.
+ROUGE-L: 0.6667
+
+Summary 32
+Human Summary:
+Francis and Monica are discussing when to work on the financial report.
+Generated Summary:
+Monica and Francis will meet on Friday afternoon to work on the financial report.
+ROUGE-L: 0.5385
+
+Summary 33
+Human Summary:
+#Person1# takes an interview workshop. #Person2# offer #Person1# some useful tips on getting ready for an interview.
+Generated Summary:
+#Person1 is attending an interview class.
+ROUGE-L: 0.2609
+
+Summary 34
+Human Summary:
+#Person1# wants Mike to act more angry, but Mike thinks he should act both angry and sad.
+Generated Summary:
+#Person1 wants to get more anger from Mike. #Person2 wants to get more sadness from Jason. #Person1 and #Person2 are going to try something new.
+ROUGE-L: 0.2857
+
+Summary 35
+Human Summary:
+#Person1# greets Mrs. Todd and then they say goodbye to each other.
+Generated Summary:
+#Person1 and #Person2 have just moved to this town. They haven't seen each other for a long time.
+ROUGE-L: 0.3226
+
+Summary 36
+Human Summary:
+Bill is tired. Bill and #Person1# talk about Bill's brother.
+Generated Summary:
+#Person2# is tired. #Person1# is going to meet a friend at five o'clock sharp.
+ROUGE-L: 0.2308
+
+Summary 37
+Human Summary:
+Simon and Cleo have different opinions towards the demonstration to help stop the spread of nuclear weapons. Cleo thinks it is useless, while Simon considers that Cleo should go to the demonstration.
+Generated Summary:
+#Person1 is going to a demonstration tomorrow to stop the spread of nuclear weapons. #Person2 is not going. #Person1 will ask the students in his political science class to join him.
+ROUGE-L: 0.3175
+
+Summary 38
+Human Summary:
+#Person1# advises #Person2# not to let anyone in casually.
+Generated Summary:
+#Person1: Don't let in anyone who says 'electricity' or 'gas'.
+ROUGE-L: 0.3
+
+Summary 39
+Human Summary:
+Mark wants to borrow Maggie's class notes. Maggie suggests Mark copy them in the library and invites him to be study partners.
+Generated Summary:
+#Person1 wants to borrow Maggie's notes for history. #Person2 wants to borrow Maggie's notes for history. #Person1 and #Person2 will be study partners.
+ROUGE-L: 0.4583
+
+Summary 40
+Human Summary:
+#Person2# wants to enroll in Professor Turner's course, and Professor Turner agrees to consider his application.
+Generated Summary:
+#Person2 wants to enroll in Professor Turner's Advanced Geology course next semester.
+ROUGE-L: 0.6
+
+Summary 41
+Human Summary:
+#Person1# wants to change the broken pendant in #Person2#'s shop.
+Generated Summary:
+#Person1 bought a pendant in the shop, but it's broken. #Person2 will replace it for him.
+ROUGE-L: 0.2857
+
+Summary 42
+Human Summary:
+#Person1# is showing the new clothes to #Person2#, but #Person2# is busy watching the games. They quarrel and get angry.
+Generated Summary:
+#Person1 is buying clothes for the Boxing Day sales. #Person2 is watching the game.
+ROUGE-L: 0.4118
+
+Summary 43
+Human Summary:
+#Person1# and #Person2# are looking at jobs. #Person2# is interested in the media industry.
+Generated Summary:
+#Person2 wants to work in the interactive media.
+ROUGE-L: 0.3636
+
+Summary 44
+Human Summary:
+#Person2# tells #Person1# that #Person2# is bored and explains the reasons, so #Person1# suggests #Person2# read some old newspapers and be quiet.
+Generated Summary:
+#Person2 is bored at a charity meeting. #Person1 has to listen to speeches and take notes. #Person2 has brought his iPod and headphones. #Person1 suggests reading old newspapers. #Person2 doesn't like crosswords.
+ROUGE-L: 0.2909
+
+Summary 45
+Human Summary:
+Sarah tells #Person1# that she can't afford a new house. #Person1# says #Person1#'s sister-in-law bought a cheap house and suggests Sarah should buy a house far from the city center.
+Generated Summary:
+Sarah can't afford to buy a house near her company. #Person1 suggests buying a house far away from the city center.
+ROUGE-L: 0.5357
+
+Summary 46
+Human Summary:
+#Person1# hosts the week's People You Meet, featuring Mark Leach. Mark introduces his work as an information officer in London.
+Generated Summary:
+This week's People You Meet is Mark Leach, an information officer in London.
+ROUGE-L: 0.6857
+
+Summary 47
+Human Summary:
+Lucy likes English and P.E. best, but Lin Fang's favorite is Chinese and Science.
+Generated Summary:
+Lin Fang's favorite subject is English. Nancy's favorite subject is math.
+ROUGE-L: 0.3448
+
+Summary 48
+Human Summary:
+James comes to help Mrs. Thomas to do some housework on the weekend. James is saving up to buy a bike.
+Generated Summary:
+#Person1 cleaned the yard, swept the steps and took out the garbage on Saturdays. #Person2 is grateful to #Person1 for his help. #Person1 is saving up to buy a bike. #Person1 will be away next weekend.
+ROUGE-L: 0.3158
+
+Summary 49
+Human Summary:
+#Person1# and #Person2# agree that it still felt very cold in spring.
+Generated Summary:
+#Person1: Spring is finally here, but it's still very cold at night. #Person2: They turned the heat off 6 days ago. It's freezing in my apartment at night. I have to turn on the air conditioner to blow hot air to warm things up a little.
+ROUGE-L: 0.2
+
+Summary 50
+Human Summary:
+#Person1# wants Mike to act more angry, but Mike thinks he should act both angry and sad.
+Generated Summary:
+#Person1 wants to get more anger from Mike. #Person2 wants to get more sadness from Jason. #Person1 and #Person2 are going to try something different.
+ROUGE-L: 0.2857
+
